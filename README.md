@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Samuel Augsburger 👋
 
-<!--
-**AISwiftlySamuel/AISwiftlySamuel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & CEO of **AI Swiftly Sweden AB**. I help small and medium-sized
+businesses adopt AI in a practical, responsible and business-driven way.
 
-Here are some ideas to get you started:
+- 🔹 AI strategy for SMEs
+- 🔹 Workshops and training in Microsoft Copilot and M365
+- 🔹 AI-powered sales training
+- 🔹 Digital transformation advisory
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Find me
+- Website: [aiswiftly.com](https://aiswiftly.com)
+- LinkedIn: [Samuel Augsburger](https://www.linkedin.com/in/augsburger)
+- Email: samuel.augsburger@aiswiftly.com
+
+## Currently
+Studying Web Development and building practical examples of
+how AI and code simplify everyday work for small businesses.
